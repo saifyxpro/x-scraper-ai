@@ -1,0 +1,58 @@
+# Dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+*.env
+
+# Storage
+storage/
+exports/
+*.json
+!package.json
+
+# Session
+session.json
+cookies.json
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Playwright
+playwright-report/
+test-results/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Temporary
+temp/
+tmp/
+*.tmp
+
+# Coverage
+.coverage
+htmlcov/
