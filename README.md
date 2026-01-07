@@ -5,6 +5,7 @@
 ![Gradio](https://img.shields.io/badge/Gradio-6.2.0-blue)
 ![OpenAI](https://img.shields.io/badge/OpenAI-GPT--5-green)
 ![Python](https://img.shields.io/badge/Python-3.10+-yellow)
+![Crawlee](https://img.shields.io/badge/Crawlee-Playwright-orange)
 ![License](https://img.shields.io/badge/License-MIT-purple)
 
 ## 🎬 Demo
@@ -13,11 +14,20 @@ https://github.com/user-attachments/assets/demo.mp4
 
 ## 📸 Screenshots
 
-| AI Chat | Profile | Search |
-|---------|---------|--------|
-| ![AI Chat](assets/pic1.png) | ![Profile](assets/pic2.png) | ![Search](assets/pic3.png) |
+### AI Chat
+![AI Chat](assets/ai-chat-demo.png)
 
-![Full UI](assets/pic4.png)
+### Profile Scraping
+![Profile](assets/profile-demo.png)
+
+### Tweet Scraping
+![Tweet](assets/tweet-demo.png)
+
+### Search
+![Search](assets/search-demo.png)
+
+### Replies
+![Replies](assets/replies-demo.png)
 
 ## ✨ Features
 
